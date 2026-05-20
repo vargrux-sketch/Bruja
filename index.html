@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mi Bruja ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:url('fondo.png') center center/cover no-repeat;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+backdrop-filter:blur(2px);
+}
+
+.container{
+position:relative;
+z-index:2;
+width:90%;
+max-width:500px;
+padding:30px;
+border-radius:25px;
+background:rgba(255,255,255,0.12);
+backdrop-filter:blur(10px);
+box-shadow:0 0 25px rgba(255,255,255,0.4);
+border:1px solid rgba(255,255,255,0.2);
+text-align:center;
+color:white;
+}
+
+.title{
+font-size:3rem;
+color:#ffb6d9;
+text-shadow:
+0 0 10px #ff69b4,
+0 0 20px #ff69b4,
+0 0 40px #ff1493;
+margin-bottom:10px;
+font-weight:bold;
+}
+
+.subtitle{
+margin-bottom:20px;
+font-size:1rem;
+opacity:0.9;
+}
+
+input{
+width:100%;
+padding:14px;
+border:none;
+outline:none;
+border-radius:15px;
+margin-top:15px;
+font-size:1rem;
+text-align:center;
+background:rgba(255,255,255,0.2);
+color:white;
+}
+
+input::placeholder{
+color:#ffe6f2;
+}
+
+button{
+margin-top:18px;
+padding:13px 35px;
+border:none;
+border-radius:20px;
+background:#ff4fa3;
+color:white;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 20px rgba(255,105,180,0.6);
+}
+
+button:hover{
+transform:scale(1.05);
+background:#ff2f92;
+}
+
+.letter{
+display:none;
+animation:fadeIn 2s ease;
+max-height:70vh;
+overflow-y:auto;
+padding-right:5px;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:scale(0.9);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+.paper{
+margin-top:20px;
+background:rgba(255,240,245,0.92);
+padding:25px;
+border-radius:20px;
+color:#5a1a35;
+box-shadow:0 0 20px rgba(255,255,255,0.3);
+}
+
+.paper h2{
+font-size:2rem;
+margin-bottom:20px;
+color:#d63384;
+}
+
+.paper p{
+line-height:1.9;
+font-size:1.05rem;
+white-space:pre-line;
+text-align:left;
+}
+
+.music{
+margin-top:20px;
+background:rgba(255,255,255,0.15);
+padding:15px;
+border-radius:20px;
+backdrop-filter:blur(5px);
+}
+
+.music-title{
+font-size:1rem;
+margin-bottom:10px;
+}
+
+.floating{
+position:absolute;
+font-size:25px;
+animation:float 10s linear infinite;
+opacity:0.8;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh) rotate(0deg);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+to{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+.footer{
+margin-top:20px;
+font-size:1.3rem;
+color:white;
+text-shadow:0 0 10px pink;
+}
+
+::-webkit-scrollbar{
+width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+background:pink;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div id="effects"></div>
+
+<div class="container">
+
+<div id="login">
+
+<div class="title">Bruja ♥️</div>
+
+<div class="subtitle">
+Este mensaje es solo para ti 🔒
+</div>
+
+<input type="password" id="password" placeholder="Ingresa la contraseña">
+
+<button onclick="checkPassword()">Entrar ♥️</button>
+
+<div style="margin-top:15px;color:#ffd1e8;">
+Pista: piensa en tu apodo🤪 
+</div>
+
+</div>
+
+<div class="letter" id="letter">
+
+<div class="music">
+
+<div class="music-title">
+🎵 Te Odio, Te Amo - Alvany ♥️
+</div>
+
+<audio id="music" controls autoplay loop style="width:100%;">
+<source src="cancion.mpeg" type="audio/mpeg">
+</audio>
+
+</div>
+
+<div class="paper">
+
+<h2>Hola mi amor ♥️</h2>
+
+<p>
+Hola mi amor tal vez ahora no estés del todo bien 🥺 y entiendo que no me quieras contar lo que pasa pero se que vas a confiar en mí y me lo vas a decir.
+
+Solo quería decirte lo mucho que te amo♥️ sabes que sí tú estás mal yo también 🥺❤💕.
+
+Espero que está pequeña notita te saque una sonrisa porque lo estoy haciendo con todo el amor del mundo 🥺.
+
+Quizá no sé cómo demostrarte cuánto te amo pero créeme que es mucho mucho más de lo que crees ♥️.
+
+Eres lo mejor que me ha pasado en la vida y no pienso dejarte ir.
+
+Na más tenme un poquito de paciencia si es que a veces soy un poquito insoportable pero sé que me va entender 🥺♥️.
+
+Usted sabe lo mucho que la amo y pues nada mi amor aquí estoy para lo que usted quiera.
+
+TE AMOOOOOOOOO ♥️
+</p>
+
+</div>
+
+<div class="footer">
+🌹 TE AMO BRUJA ♥️ 🌹
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+const password=document.getElementById('password').value.trim().toLowerCase();
+
+if(password==='pan con pan'){
+
+document.getElementById('login').style.display='none';
+
+document.getElementById('letter').style.display='block';
+
+document.getElementById('music').play();
+
+}else{
+
+alert('Contraseña incorrecta 🥺');
+
+}
+
+}
+
+const effects=document.getElementById('effects');
+
+function createEffect(text){
+
+const el=document.createElement('div');
+
+el.classList.add('floating');
+
+el.innerHTML=text;
+
+el.style.left=Math.random()*100+'vw';
+
+el.style.animationDuration=(Math.random()*5+6)+'s';
+
+el.style.fontSize=(Math.random()*20+20)+'px';
+
+effects.appendChild(el);
+
+setTimeout(()=>{
+el.remove();
+},10000);
+
+}
+
+setInterval(()=>{
+
+createEffect('🌹');
+
+createEffect('❤️');
+
+createEffect('Bruja ♥️');
+
+createEffect('✨');
+
+},500);
+
+</script>
+
+</body>
+</html>
